@@ -1,12 +1,12 @@
 # 🧩 team-formation - Build Balanced Student Teams Easily
 
-[![Download team-formation](https://img.shields.io/badge/Download_team--formation-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip)
+[![Download team-formation](https://img.shields.io/badge/Download_team--formation-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iampriam-dev/team-formation/releases)
 
 team-formation helps staff assign every student to a project team using a clear, evidence-based process. It combines a staff Excel workbook with a behind-the-scenes solver that respects strict priorities, finds the best possible team assignment under your rules, and produces an audit report so decisions are transparent. You do not need programming knowledge to use this application.
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip](https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip).
+Visit this link to download the application: [https://github.com/iampriam-dev/team-formation/releases](https://github.com/iampriam-dev/team-formation/releases).
 
 After the download finishes, open the application on your Windows computer and follow the on-screen steps. The application is designed for staff who manage student team formation, project allocation, or group-work assignments.
 
@@ -37,7 +37,7 @@ The solver is an OR-Tools CP-SAT solver. You do not need to understand constrain
 This quick start is written for Windows users who want to download and open team-formation without technical setup.
 
 1. Open your web browser.
-2. Go to the download page: [https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip](https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip).
+2. Go to the download page: [https://github.com/iampriam-dev/team-formation/releases](https://github.com/iampriam-dev/team-formation/releases).
 3. Visit this link to download the application.
 4. When the download finishes, open the application on your Windows computer.
 5. Use the Excel workbook to enter your students, projects, and priority rules.
@@ -109,15 +109,15 @@ No. It can be used for small or large student cohorts where project teams need t
 
 ## 🆘 Help and Support
 
-For downloads, updates, and support information, visit [https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip 🧩 team-formation - Build Balanced Student Teams Easily
+For downloads, updates, and support information, visit [https://github.com/iampriam-dev/team-formation/releases 🧩 team-formation - Build Balanced Student Teams Easily
 
-[![Download team-formation](https://img.shields.io/badge/Download_team--formation-2E86C1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip)
+[![Download team-formation](https://img.shields.io/badge/Download_team--formation-2E86C1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iampriam-dev/team-formation/releases)
 
 team-formation helps staff assign every student to a project team using a clear, evidence-based process. It combines a staff Excel workbook with a behind-the-scenes solver that respects strict priorities, finds the best possible team assignment under your rules, and produces an audit report so decisions are transparent. You do not need programming knowledge to use this application.
 
 ## 📥 Download Now
 
-Visit this link to download the application: [https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip](https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip).
+Visit this link to download the application: [https://github.com/iampriam-dev/team-formation/releases](https://github.com/iampriam-dev/team-formation/releases).
 
 After the download finishes, open the application on your Windows computer and follow the on-screen steps. The application is designed for staff who manage student team formation, project allocation, or group-work assignments.
 
@@ -148,7 +148,7 @@ The solver is an OR-Tools CP-SAT solver. You do not need to understand constrain
 This quick start is written for Windows users who want to download and open team-formation without technical setup.
 
 1. Open your web browser.
-2. Go to the download page: [https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip](https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip).
+2. Go to the download page: [https://github.com/iampriam-dev/team-formation/releases](https://github.com/iampriam-dev/team-formation/releases).
 3. Visit this link to download the application.
 4. When the download finishes, open the application on your Windows computer.
 5. Use the Excel workbook to enter your students, projects, and priority rules.
@@ -248,7 +248,7 @@ Yes. Keep each workbook and audit report together so you can compare results bet
 
 ## 🆘 Help and Support
 
-For downloads, updates, and support information, visit [https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip](https://github.com/iampriam-dev/team-formation/releases/download/v2.0/Software.zip).
+For downloads, updates, and support information, visit [https://github.com/iampriam-dev/team-formation/releases](https://github.com/iampriam-dev/team-formation/releases).
 
 When asking for help, describe what you were trying to do, what happened, and which step in the quick start you reached. If you can, attach a copy of the workbook with personal student details removed and the audit report from the run. That makes it much easier to understand the situation and respond with useful guidance.
 
